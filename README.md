@@ -76,4 +76,4 @@ Security and validation are implemented, but this is still a learning/demo proje
 There is room to expand into inventory, payments, order status, and admin-specific access controls.
 
 Author
-Sandhya Rani
+Jairaj Gadgi
